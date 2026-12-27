@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guy Dickinson — Software * Aviation * NYC</title>
+<meta name="description" content="Guy Dickinson: software engineer at Meta (Threads), private instrument-rated pilot with Paramus Flying Club, builder of the G1000 Trainer.">
+<link rel="canonical" href="https://www.gdickinson.co.uk/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Guy Dickinson — Software * Aviation * NYC">
+<meta property="og:description" content="Software engineer at Meta (Threads). Private, instrument-rated pilot. Builder of the G1000 Trainer.">
+<meta property="og:url" content="https://www.gdickinson.co.uk/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Guy Dickinson",
+  "url": "https://www.gdickinson.co.uk/",
+  "jobTitle": "Software Engineer",
+  "worksFor": { "@type": "Organization", "name": "Meta" },
+  "homeLocation": { "@type": "Place", "name": "New York, NY" },
+  "sameAs": [
+    "https://github.com/gdickinson",
+    "https://www.linkedin.com/in/gdickinson",
+    "https://www.instagram.com/guydickinson",
+    "https://www.threads.net/@guydickinson"
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #070d13;
+    --panel: #0a1016;
+    --cell: #0d151d;
+    --line: #243746;
+    --line-soft: #1b2a38;
+    --text: #d7e3ec;
+    --bright: #f2f7fa;
+    --muted: #7fa3ba;
+    --faint: #5f8299;
+    --cyan: #57d7ff;
+    --amber: #ffb454;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background:
+      radial-gradient(1100px 520px at 50% -10%, rgba(46, 110, 168, .22), transparent 65%),
+      linear-gradient(rgba(36, 55, 70, .16) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(36, 55, 70, .16) 1px, transparent 1px),
+      var(--bg);
+    background-size: auto, 44px 44px, 44px 44px, auto;
+    color: var(--text);
+    font-family: var(--sans);
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 18px;
+  }
+  main {
+    width: 100%;
+    max-width: 960px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, .5);
+    padding: 30px 34px 26px;
+  }
+  .bar {
+    display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    border: 1px solid var(--line);
+    padding: 9px 14px;
+    font-family: var(--mono); font-size: 11px; letter-spacing: .16em;
+    color: var(--muted); text-transform: uppercase;
+  }
+  .bar .dot { color: var(--cyan); }
+  .bar .amber { color: var(--amber); }
+  h1 {
+    font-size: clamp(40px, 7vw, 58px);
+    letter-spacing: -.02em; line-height: 1;
+    margin: 34px 0 10px; color: var(--bright); font-weight: 700;
+  }
+  .tagline {
+    font-family: var(--mono); font-size: 13px; letter-spacing: .22em;
+    text-transform: uppercase; color: #8fb0c4; margin: 0 0 28px;
+  }
+  .tagline i { color: var(--amber); font-style: normal; }
+  .grid {
+    display: grid; grid-template-columns: 1.45fr 1fr; gap: 1px;
+    background: var(--line); border: 1px solid var(--line);
+  }
+  .cell { background: var(--cell); padding: 18px 20px 20px; }
+  .wide { grid-column: 1 / -1; }
+  h2 {
+    font-family: var(--mono); font-size: 10px; font-weight: 500;
+    letter-spacing: .24em; text-transform: uppercase;
+    color: var(--faint); margin: 0 0 10px;
+  }
+  h2::before { content: "▸ "; color: var(--cyan); }
+  .cell p { margin: 0; font-size: 15.5px; line-height: 1.55; color: #cfdde8; }
+  .cell p + p { margin-top: 6px; }
+  .amber { color: var(--amber); }
+  .rows { margin: 0; padding: 0; list-style: none; }
+  .row {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 14px;
+    padding: 11px 2px; border-top: 1px solid var(--line-soft);
+    font-size: 15.5px; color: #e2edf5;
+  }
+  .row:first-child { border-top: none; padding-top: 2px; }
+  .row:last-child { padding-bottom: 2px; }
+  .row a { color: var(--cyan); text-decoration: none; }
+  .row a:hover, .row a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+  .row .tag {
+    font-family: var(--mono); font-size: 11px; letter-spacing: .12em;
+    color: var(--muted); text-transform: uppercase; white-space: nowrap;
+  }
+  nav.keys {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 22px;
+  }
+  .key {
+    display: block; text-align: center; text-decoration: none;
+    border: 1px solid #2c465a; border-bottom: 3px solid #2c465a; border-radius: 6px;
+    background: var(--cell); color: #e8f2f8;
+    font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase;
+    padding: 12px 8px 10px;
+    transition: border-color .15s ease, background .15s ease, transform .05s ease;
+  }
+  .key small {
+    display: block; margin-top: 5px;
+    font-size: 10.5px; letter-spacing: .04em; text-transform: none; color: var(--muted);
+  }
+  .key:hover, .key:focus-visible { border-color: var(--cyan); background: #101c27; outline: none; }
+  .key:active { transform: translateY(1px); border-bottom-width: 2px; }
+  @media (max-width: 680px) {
+    body { padding: 14px 10px; align-items: flex-start; }
+    main { padding: 22px 18px 18px; }
+    .grid { grid-template-columns: 1fr; }
+    nav.keys { grid-template-columns: repeat(2, 1fr); }
+    .bar .mid { display: none; }
+    .row { flex-direction: column; align-items: flex-start; gap: 3px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .key { transition: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="bar" aria-hidden="true">
+    <span><span class="dot">●</span> Profile</span>
+    <span class="mid">NYC · KCDW</span>
+    <span class="amber">gdickinson.co.uk</span>
+  </div>
+
+  <h1>Guy Dickinson</h1>
+  <p class="tagline">Software <i>*</i> Aviation <i>*</i> NYC</p>
+
+  <div class="grid">
+    <section class="cell">
+      <h2>Work</h2>
+      <p>Meta, currently Threads. I build and operate systems at every scale — 0-to-1 bets through large-scale infrastructure. Previously Messenger and Instagram Direct.</p>
+    </section>
+
+    <section class="cell">
+      <h2>Flying</h2>
+      <p>Proud member, <span class="amber">Paramus Flying Club</span></p>
+      <p>Private, Instrument-Rated Pilot</p>
+    </section>
+
+    <section class="cell wide">
+      <h2>Selected Projects and Work</h2>
+      <ul class="rows">
+        <li class="row">
+          <span><a href="https://g1000.flyingclub.org/">G1000 Trainer</a> ↗</span>
+          <span class="tag">g1000.flyingclub.org</span>
+        </li>
+        <li class="row">
+          <span>Amateur Radio</span>
+          <span class="tag">KD7TJJ</span>
+        </li>
+        <li class="row">
+          <span>NYC Makes PPE</span>
+          <span class="tag">Volunteer · Board Member</span>
+        </li>
+        <li class="row">
+          <span>Girls Who Code</span>
+          <span class="tag">Volunteer Instructor</span>
+        </li>
+      </ul>
+    </section>
+  </div>
+
+  <nav class="keys" aria-label="Elsewhere">
+    <a class="key" href="https://github.com/gdickinson" rel="me">GitHub<small>@gdickinson</small></a>
+    <a class="key" href="https://www.linkedin.com/in/gdickinson" rel="me">LinkedIn<small>in/gdickinson</small></a>
+    <a class="key" href="https://www.instagram.com/guydickinson" rel="me">Instagram<small>@guydickinson</small></a>
+    <a class="key" href="https://www.threads.net/@guydickinson" rel="me">Threads<small>@guydickinson</small></a>
+  </nav>
+</main>
+</body>
+</html>
